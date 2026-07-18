@@ -21,7 +21,7 @@ Currently sharpening exploit development, reversing, and web exploitation, one m
 
 **Systems**
 
-![Artix](https://img.shields.io/badge/Artix%20·%20runit-0d1117?style=flat&logo=artixlinux&logoColor=10A0CC)
+![Artix](https://img.shields.io/badge/Artix%20·%20i3wm-0d1117?style=flat&logo=artixlinux&logoColor=10A0CC)
 ![Gentoo](https://img.shields.io/badge/Gentoo%20·%20dwm-0d1117?style=flat&logo=gentoo&logoColor=54487A)
 
 ---
