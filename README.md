@@ -8,7 +8,7 @@
 
 ### `whoami`
 
-Pentester and Offsec enthusiast from Transylvania. I'm into reveng, web pentest, and going deep into what I like. Honestly, I'd rather suck at low-level stuffs rather than use some generic, "user-friendly" shiet. I write my own tools sometimes-/ sometimes not when I'm lazy. I care way more about understanding something very deeply than just learning it because it works.
+Pentester and Offsec enthusiast from Transylvania. I'm into reveng, web pentest, and going deep into what I like. Honestly, I'd rather suck at low-level stuffs than use some generic, "user-friendly" shiet. I write my own tools sometimes-/ sometimes not when I'm lazy. I care way more about understanding something very deeply than just learning it because it works.
 
 Currently sharpening exploit development, reversing, and web exploitation, one machine at a time.
 
