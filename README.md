@@ -1,10 +1,10 @@
 <!--
   repo: b33r00/b33r00  ->  a profilod tetejere renderelodik.
-  A fejlec egy sajat animalt SVG: assets/header.svg
+  A fejlec egy sajat animalt SVG (BloodHound-stilusu attack path): assets/header.svg
   A HTB / THM / Website badge-ek kattinthatoak.
 -->
 
-![signal trace](./header.svg)
+![attack path](./header.svg)
 
 ### `whoami`
 
