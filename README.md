@@ -8,12 +8,9 @@
 
 ### `whoami`
 
-Penetration tester from Transylvania. I work in offensive security — reverse
-engineering, protocol analysis, and low-level systems internals. I'd rather write
-my own tooling than rely on someone else's, and I care more about understanding
-*why* an exploit works than just landing it.
+Pentester and Offsec enthusiast from Transylvania. I'm into reveng, web pentest, and going deep into what I like. Honestly, I'd rather suck at low-level stuffs rather than use some generic, "user-friendly" shiet. I write my own tools sometimes-/ sometimes not when I'm lazy. I care way more about understanding something very deeply than just learning it because it works.
 
-Currently: sharpening exploit development and reversing, one machine at a time.
+Currently sharpening exploit development, reversing, and web exploitation, one machine at a time.
 
 **Languages**
 
