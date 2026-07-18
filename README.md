@@ -1,9 +1,10 @@
 <!--
   repo: b33r00/b33r00  ->  a profilod tetejere renderelodik.
-  A HTB / THM / Website badge-ek kattinthatoak: ravisznek a profilra.
+  A fejlec egy sajat animalt SVG: assets/header.svg
+  A HTB / THM / Website badge-ek kattinthatoak.
 -->
 
-![snake](https://raw.githubusercontent.com/b33r00/b33r00/output/snake-dark.svg)
+![signal trace](./assets/header.svg)
 
 ### `whoami`
 
