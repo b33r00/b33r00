@@ -4,7 +4,7 @@
   A HTB / THM / Website badge-ek kattinthatoak.
 -->
 
-![signal trace](./assets/header.svg)
+![signal trace](./header.svg)
 
 ### `whoami`
 
